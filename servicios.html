@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servicios | EcoControl Plagas</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/servicios.js" defer></script>
+</head>
+<body>
+  <header class="encabezado">
+    <div class="contenedor barra-nav">
+      <a href="index.html" class="marca">EcoControl Plagas</a>
+      <button id="btn-menu" class="btn-menu" type="button">Menú</button>
+      <nav>
+        <ul id="menu-lista" class="menu-lista">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="prevencion.html">Prevención</a></li>
+          <li><a href="contacto.html">Cotizar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="seccion">
+    <div class="contenedor">
+      <h1 class="titulo-seccion">Catálogo de Fumigación y Control</h1>
+      <p class="descripcion-seccion">Filtra por tipo de plaga para encontrar el servicio adecuado.</p>
+
+      <div class="grupo-botones" id="filtros-servicios">
+        <button class="btn btn-secundario btn-filtro seleccionado" data-filtro="todos" type="button">Todos (6)</button>
+        <button class="btn btn-secundario btn-filtro" data-filtro="insectos" type="button">Insectos</button>
+        <button class="btn btn-secundario btn-filtro" data-filtro="roedores" type="button">Roedores</button>
+      </div>
+
+      <p id="contador-servicios" class="descripcion-seccion">Mostrando 6 servicios disponibles.</p>
+
+      <div class="contenedor-flex" id="lista-servicios">
+        <article class="tarjeta servicio-item" data-categoria="insectos">
+          <div>
+            <span class="etiqueta">Insectos</span>
+            <h3>Control de Cucaracha Alemana</h3>
+            <p>Tratamiento integral en cocinas con gel de alta atracción. No requiere desalojar el inmueble.</p>
+          </div>
+          <button class="btn btn-seleccionar" data-servicio="Control de Cucaracha Alemana" type="button">Elegir este servicio</button>
+        </article>
+
+        <article class="tarjeta servicio-item" data-categoria="roedores">
+          <div>
+            <span class="etiqueta">Roedores</span>
+            <h3>Desratización Residencial</h3>
+            <p>Colocación estratégica de estaciones seguras y revisión de puntos de ingreso en patios y azoteas.</p>
+          </div>
+          <button class="btn btn-seleccionar" data-servicio="Desratización Residencial" type="button">Elegir este servicio</button>
+        </article>
+
+        <article class="tarjeta servicio-item" data-categoria="insectos">
+          <div>
+            <span class="etiqueta">Insectos</span>
+            <h3>Erradicación de Chinches de Cama</h3>
+            <p>Aplicación térmica y residual en colchones, bases y zoclos con refuerzo programado a los 15 días.</p>
+          </div>
+          <button class="btn btn-seleccionar" data-servicio="Erradicación de Chinches de Cama" type="button">Elegir este servicio</button>
+        </article>
+
+        <article class="tarjeta servicio-item" data-categoria="roedores">
+          <div>
+            <span class="etiqueta">Roedores</span>
+            <h3>Control Industrial de Ratas</h3>
+            <p>Programa mensual con bitácora y plano de estaciones para bodegas, restaurantes y comercios.</p>
+          </div>
+          <button class="btn btn-seleccionar" data-servicio="Control Industrial de Ratas" type="button">Elegir este servicio</button>
+        </article>
+
+        <article class="tarjeta servicio-item" data-categoria="insectos">
+          <div>
+            <span class="etiqueta">Insectos</span>
+            <h3>Control de Termitas y Polilla</h3>
+            <p>Barrera química preventiva y curativa para proteger estructuras de madera y muebles.</p>
+          </div>
+          <button class="btn btn-seleccionar" data-servicio="Control de Termitas y Polilla" type="button">Elegir este servicio</button>
+        </article>
+
+        <article class="tarjeta servicio-item" data-categoria="insectos">
+          <div>
+            <span class="etiqueta">Insectos</span>
+            <h3>Fumigación de Alacranes y Arañas</h3>
+            <p>Aspersión perimetral interior y exterior de efecto residual prolongado.</p>
+          </div>
+          <button class="btn btn-seleccionar" data-servicio="Fumigación de Alacranes y Arañas" type="button">Elegir este servicio</button>
+        </article>
+      </div>
+    </div>
+  </main>
+  <footer class="pie">
+    <div class="contenedor pie-flex">
+      <p>&copy; <span id="anio-actual">2026</span> EcoControl Plagas. Todos los derechos reservados.</p>
+      <button id="btn-subir" class="btn-subir" type="button">Subir</button>
+    </div>
+  </footer>
+</body>
+</html>
+

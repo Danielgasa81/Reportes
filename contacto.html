@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cotizar | EcoControl Plagas</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/contacto.js" defer></script>
+</head>
+<body>
+  <header class="encabezado">
+    <div class="contenedor barra-nav">
+      <a href="index.html" class="marca">EcoControl Plagas</a>
+      <button id="btn-menu" class="btn-menu" type="button">Menú</button>
+      <nav>
+        <ul id="menu-lista" class="menu-lista">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="prevencion.html">Prevención</a></li>
+          <li><a href="contacto.html">Cotizar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="seccion">
+    <div class="contenedor">
+      <h1 class="titulo-seccion">Solicitar Cotización Rápida</h1>
+      <p class="descripcion-seccion">Completa los datos para calcular una estimación inmediata y agendar visita.</p>
+
+      <div class="layout-contacto">
+        <form id="form-cotizacion" class="columna-form">
+          <div class="campo">
+            <label for="nombre-cliente">Nombre completo:</label>
+            <input id="nombre-cliente" type="text" required placeholder="Ej. Laura Hernández">
+          </div>
+
+          <div class="campo">
+            <label for="telefono-cliente">Teléfono de contacto:</label>
+            <input id="telefono-cliente" type="tel" required placeholder="Ej. 55-9876-5432">
+          </div>
+
+          <div class="campo">
+            <label for="tipo-plaga">Tipo de servicio:</label>
+            <select id="tipo-plaga">
+              <option value="650">Control de Cucarachas / Hormigas ($650 base)</option>
+              <option value="850">Desratización de Ratas y Ratones ($850 base)</option>
+              <option value="950">Erradicación de Chinches de Cama ($950 base)</option>
+              <option value="750">Fumigación Perimetral de Alacranes / Arañas ($750 base)</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="metros-inmueble">Superficie aproximada (m²):</label>
+            <input id="metros-inmueble" type="number" min="20" max="2000" value="80">
+          </div>
+
+          <div class="campo">
+            <label for="notas-cliente">Detalles adicionales:</label>
+            <textarea id="notas-cliente" rows="3" placeholder="Indica si es casa, departamento o negocio..."></textarea>
+          </div>
+
+          <button type="submit" class="btn">Enviar solicitud</button>
+          <div id="mensaje-envio" class="mensaje-estado"></div>
+        </form>
+
+        <aside class="columna-resumen">
+          <h3>Resumen Estimado</h3>
+          <p><strong>Servicio:</strong> <span id="resumen-servicio">Control de Cucarachas / Hormigas</span></p>
+          <p><strong>Superficie:</strong> <span id="resumen-metros">80</span> m²</p>
+          <p><strong>Costo aproximado:</strong> $<span id="resumen-precio">650</span> MXN</p>
+          <hr style="margin: 12px 0;">
+          <p>Incluye inspección técnica, aplicación certificada y garantía de seguimiento.</p>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie-flex">
+      <p>&copy; <span id="anio-actual">2026</span> EcoControl Plagas. Todos los derechos reservados.</p>
+      <button id="btn-subir" class="btn-subir" type="button">Subir</button>
+    </div>
+  </footer>
+</body>
+</html>

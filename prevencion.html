@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prevención | EcoControl Plagas</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/prevencion.js" defer></script>
+</head>
+<body>
+  <header class="encabezado">
+    <div class="contenedor barra-nav">
+      <a href="index.html" class="marca">EcoControl Plagas</a>
+      <button id="btn-menu" class="btn-menu" type="button">Menú</button>
+      <nav>
+        <ul id="menu-lista" class="menu-lista">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="prevencion.html">Prevención</a></li>
+          <li><a href="contacto.html">Cotizar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="seccion">
+    <div class="contenedor">
+      <h1 class="titulo-seccion">Guía Rápida de Prevención</h1>
+      <p class="descripcion-seccion">Escribe el nombre de una plaga para filtrar consejos prácticos.</p>
+
+      <input id="buscador-plaga" class="caja-busqueda" type="text" placeholder="Buscar: rata, cucaracha, mosquito, chinche...">
+
+      <div class="contenedor-flex" id="tarjetas-prevencion">
+        <article class="tarjeta consejo-plaga">
+          <h3>Ratas y ratones</h3>
+          <p>Sella huecos mayores a 1 cm alrededor de tuberías, guarda alimento en recipientes cerrados y evita acumular cartón.</p>
+        </article>
+        <article class="tarjeta consejo-plaga">
+          <h3>Cucarachas</h3>
+          <p>No dejes platos sucios durante la noche, repara fugas de agua bajo el fregadero y limpia detrás de la estufa.</p>
+        </article>
+        <article class="tarjeta consejo-plaga">
+          <h3>Mosquitos</h3>
+          <p>Elimina agua estancada en macetas, cubetas y canaletas, e instala mosquiteros en ventanas.</p>
+        </article>
+        <article class="tarjeta consejo-plaga">
+          <h3>Chinches</h3>
+          <p>Revisa costuras de colchones al viajar y lava ropa de cama con agua caliente si sospechas presencia.</p>
+        </article>
+      </div>
+
+      <h2 class="titulo-seccion" style="margin-top: 28px;">Preguntas frecuentes del servicio</h2>
+      <div id="acordeon-faq">
+        <div class="acordeon-item">
+          <button class="acordeon-titulo" type="button">¿Debo salir de casa durante la fumigación? <span>+</span></button>
+          <div class="acordeon-contenido">
+            <p>En tratamientos con gel no es necesario salir. En aspersión o nebulización se recomienda ventilar y esperar entre 2 y 3 horas antes de reingresar.</p>
+          </div>
+        </div>
+
+        <div class="acordeon-item">
+          <button class="acordeon-titulo" type="button">¿Los productos son seguros para mascotas? <span>+</span></button>
+          <div class="acordeon-contenido">
+            <p>Sí. Utilizamos productos autorizados de baja toxicidad y estaciones cebaderas cerradas con llave para evitar acceso de perros o gatos.</p>
+          </div>
+        </div>
+
+        <div class="acordeon-item">
+          <button class="acordeon-titulo" type="button">¿Cada cuánto tiempo se recomienda fumigar? <span>+</span></button>
+          <div class="acordeon-contenido">
+            <p>En hogares se recomienda mantenimiento preventivo cada 4 a 6 meses; en restaurantes y bodegas se realiza de forma mensual.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie-flex">
+      <p>&copy; <span id="anio-actual">2026</span> EcoControl Plagas. Todos los derechos reservados.</p>
+      <button id="btn-subir" class="btn-subir" type="button">Subir</button>
+    </div>
+  </footer>
+</body>
+</html>
